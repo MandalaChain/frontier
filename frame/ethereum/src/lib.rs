@@ -53,6 +53,7 @@ use frame_support::{
 	traits::{EnsureOrigin, Get, PalletInfoAccess, Time},
 	weights::Weight,
 };
+use frame_support::__private::log;
 use frame_system::{pallet_prelude::OriginFor, CheckWeight, WeightInfo};
 use sp_runtime::{
 	generic::DigestItem,
@@ -811,6 +812,7 @@ impl<T: Config> Pallet<T> {
 					)
 				}
 				Transaction::EIP1559(t) => {
+					log::debug!(target: "runtime", "EIP1559 transaction hash: {:?}", t.hash());
 					let access_list: Vec<(H160, Vec<H256>)> = t
 						.access_list
 						.iter()

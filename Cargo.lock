@@ -2177,7 +2177,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1145d32e826a7748b69ee8fc62d3e6355ff7f1051df53141e7048162fc90481b"
 dependencies = [
  "data-encoding",
- "syn 2.0.101",
+ "syn 1.0.109",
 ]
 
 [[package]]
@@ -2687,14 +2687,13 @@ dependencies = [
 
 [[package]]
 name = "ethereum"
-version = "0.18.2"
-source = "git+https://github.com/rust-ethereum/ethereum?rev=cf3076f07e61102eec686f6816da668f97d94f1f#cf3076f07e61102eec686f6816da668f97d94f1f"
+version = "0.15.0"
+source = "git+https://github.com/rust-ethereum/ethereum?rev=bbb544622208ef6e9890a2dbc224248f6dd13318#bbb544622208ef6e9890a2dbc224248f6dd13318"
 dependencies = [
  "bytes",
  "ethereum-types",
  "hash-db",
  "hash256-std-hasher",
- "k256",
  "parity-scale-codec",
  "rlp",
  "scale-info",
@@ -2749,7 +2748,7 @@ dependencies = [
 [[package]]
 name = "evm"
 version = "0.43.4"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503#57843f91cdd8694c2b01785e6940b1e64f93d424"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
 dependencies = [
  "auto_impl",
  "environmental",
@@ -2769,7 +2768,7 @@ dependencies = [
 [[package]]
 name = "evm-core"
 version = "0.43.0"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503#57843f91cdd8694c2b01785e6940b1e64f93d424"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
 dependencies = [
  "parity-scale-codec",
  "primitive-types",
@@ -2780,7 +2779,7 @@ dependencies = [
 [[package]]
 name = "evm-gasometer"
 version = "0.43.0"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503#57843f91cdd8694c2b01785e6940b1e64f93d424"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
 dependencies = [
  "environmental",
  "evm-core",
@@ -2791,7 +2790,7 @@ dependencies = [
 [[package]]
 name = "evm-runtime"
 version = "0.43.0"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503#57843f91cdd8694c2b01785e6940b1e64f93d424"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
 dependencies = [
  "auto_impl",
  "environmental",
