@@ -295,7 +295,7 @@ impl LegacyUnsignedTransaction {
 		);
 		let sig = s.0.serialize();
 
-		let sig = ethereum::legacy::TransactionSignature::new(
+		let sig = ethereum::TransactionSignature::new(
 			s.1.serialize() as u64 % 2 + chain_id * 2 + 35,
 			H256::from_slice(&sig[0..32]),
 			H256::from_slice(&sig[32..64]),
@@ -356,8 +356,9 @@ impl EIP2930UnsignedTransaction {
 			value: msg.value,
 			input: msg.input.clone(),
 			access_list: msg.access_list,
-			signature: ethereum::eip1559::TransactionSignature::new(recid.serialize() != 0, r, s)
-				.unwrap(),
+			odd_y_parity: recid.serialize() != 0,
+			r,
+			s,
 		})
 	}
 }
@@ -407,8 +408,9 @@ impl EIP1559UnsignedTransaction {
 			value: msg.value,
 			input: msg.input.clone(),
 			access_list: msg.access_list,
-			signature: ethereum::eip1559::TransactionSignature::new(recid.serialize() != 0, r, s)
-				.unwrap(),
+			odd_y_parity: recid.serialize() != 0,
+			r,
+			s,
 		})
 	}
 }

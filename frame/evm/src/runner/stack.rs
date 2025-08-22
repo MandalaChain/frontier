@@ -576,7 +576,6 @@ where
 					input,
 					gas_limit,
 					access_list,
-					Vec::new(),
 				)
 			},
 		)
@@ -642,7 +641,6 @@ where
 					init,
 					gas_limit,
 					access_list,
-					Vec::new(),
 				);
 				(reason, address)
 			},
@@ -716,7 +714,6 @@ where
 					salt,
 					gas_limit,
 					access_list,
-					Vec::new(),
 				);
 				(reason, address)
 			},
@@ -778,7 +775,6 @@ where
 					init,
 					gas_limit,
 					access_list,
-					Vec::new(),
 					contract_address,
 				);
 				(reason, contract_address)
@@ -1284,7 +1280,6 @@ where
 							.map_err(|_| ExitError::OutOfGas)?;
 					}
 				}
-				ExternalOperation::DelegationResolution(_) => {}
 			};
 		}
 		Ok(())

@@ -2748,7 +2748,7 @@ dependencies = [
 [[package]]
 name = "evm"
 version = "0.43.4"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#78e31607956a4a4758c3c6e40a9ae686f43690e3"
 dependencies = [
  "auto_impl",
  "environmental",
@@ -2768,7 +2768,7 @@ dependencies = [
 [[package]]
 name = "evm-core"
 version = "0.43.0"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#78e31607956a4a4758c3c6e40a9ae686f43690e3"
 dependencies = [
  "parity-scale-codec",
  "primitive-types",
@@ -2779,7 +2779,7 @@ dependencies = [
 [[package]]
 name = "evm-gasometer"
 version = "0.43.0"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#78e31607956a4a4758c3c6e40a9ae686f43690e3"
 dependencies = [
  "environmental",
  "evm-core",
@@ -2790,7 +2790,7 @@ dependencies = [
 [[package]]
 name = "evm-runtime"
 version = "0.43.0"
-source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#3653f18acc3ce4bc7f6340dd3e8ba2f0ec3df7dd"
+source = "git+https://github.com/moonbeam-foundation/evm?branch=moonbeam-polkadot-stable2503-no-7702#78e31607956a4a4758c3c6e40a9ae686f43690e3"
 dependencies = [
  "auto_impl",
  "environmental",

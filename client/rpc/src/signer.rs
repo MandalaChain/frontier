@@ -102,7 +102,7 @@ impl EthSigner for EthDevSigner {
 								action: m.action,
 								value: m.value,
 								input: m.input,
-								signature: ethereum::legacy::TransactionSignature::new(v, r, s)
+								signature: ethereum::TransactionSignature::new(v, r, s)
 									.ok_or_else(|| {
 										internal_err("signer generated invalid signature")
 									})?,
@@ -125,12 +125,9 @@ impl EthSigner for EthDevSigner {
 								value: m.value,
 								input: m.input.clone(),
 								access_list: m.access_list,
-								signature: ethereum::eip1559::TransactionSignature::new(
-									recid.serialize() != 0,
-									r,
-									s,
-								)
-								.unwrap(),
+								odd_y_parity: recid.serialize() != 0,
+								r,
+								s,
 							}));
 					}
 					TransactionMessage::EIP1559(m) => {
@@ -151,12 +148,9 @@ impl EthSigner for EthDevSigner {
 								value: m.value,
 								input: m.input.clone(),
 								access_list: m.access_list,
-								signature: ethereum::eip1559::TransactionSignature::new(
-									recid.serialize() != 0,
-									r,
-									s,
-								)
-								.unwrap(),
+								odd_y_parity: recid.serialize() != 0,
+								r,
+								s,
 							}));
 					}
 				}
